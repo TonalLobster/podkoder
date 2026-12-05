@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: weekly-show-jon-stewart
+podcast_name: The Weekly Show with Jon Stewart
+language: en
+rss: https://feeds.megaphone.fm/BVLLC2163264914
+brand_guess: smalls
+discount_guess: 60 % + free shipping
+url_guess: https://Smalls.com/TWS60
+source: https://art19.com/shows/jon-stewart
+episode: Pitching a Healthcare Fix with Mark Cuban and Wendell Potter
+published: 2026-12-02
+context: SMALLS - For a limited time, get 60% off your first order, plus free shipping, when you head to https://Smalls.com/TWS60 (https://smalls.com/TWS60).
+found: 2026-12-05

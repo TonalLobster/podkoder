@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MEGYN
+brand_guess: dailylook
+discount_guess: 50 %
+url_guess: https://dailylook.com
+source: https://www.siriusxm.com
+episode: Jensen Huang GRILLED By Both Sides, New Absurd Russell Brand Accuser, and Taylor Swift Slams Her Fans, with Adam Carolla  |  Ep. 1452
+published: 2026-12-03
+context: "DailyLook: https://dailylook.com (https://urldefense.com/v3/__https://dailylook.com__;!!PxibshUo2Yr_Ta5B!y3T2rGB0WoNPKVVRQAgu5BsnvsRxduO4M2KAgqLdJ3wUhkjRsdeKObu2hkSzWNb3d7LNykJ05lKbgFfZULa2exCixSg$) to take your style quiz and use code MEGYN for 50% off your first order."
+found: 2026-12-05

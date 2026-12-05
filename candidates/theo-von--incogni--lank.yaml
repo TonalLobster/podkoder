@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+brand_guess: incogni
+discount_guess: 60 %
+url_guess: https://incogni.com/theo
+source: https://art19.com/shows/this-past-weekend
+episode: "#698 - It's Not Over"
+published: 2026-12-03
+context: "Incogni: Go tohttps://incogni.com/t (https://incogni.com/theo)pw for 60% off an annual plan"
+found: 2026-12-05
