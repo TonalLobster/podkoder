@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: diary-of-a-ceo
+podcast_name: The Diary Of A CEO with Steven Bartlett
+language: en
+rss: https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn
+code: STEVEN
+brand_guess: cometeer
+discount_guess: $30 off
+url_guess: http://cometeer.com/steven
+source: https://steven.com/
+episode: "The Savings Expert: The AI Financial Meltdown Is Coming! | Michael Cembalest"
+published: 2026-12-03
+context: Cometeer - http://cometeer.com/steven use code STEVEN for $30 off
+found: 2026-12-05

@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MEGYN
+brand_guess: blinds
+discount_guess: $50 off
+url_guess: https://Blinds.com
+source: https://www.siriusxm.com
+episode: Jensen Huang GRILLED By Both Sides, New Absurd Russell Brand Accuser, and Taylor Swift Slams Her Fans, with Adam Carolla  |  Ep. 1452
+published: 2026-12-03
+context: "Blinds.com (https://urldefense.com/v3/__http://Blinds.com__;!!PxibshUo2Yr_Ta5B!y3T2rGB0WoNPKVVRQAgu5BsnvsRxduO4M2KAgqLdJ3wUhkjRsdeKObu2hkSzWNb3d7LNykJ05lKbgFfZULa2koZw5u0$): Visit https://Blinds.com (https://urldefense.com/v3/__https://Blinds.com__;!!PxibshUo2Yr_Ta5B!y3T2rGB0WoNPKVVRQAgu5BsnvsRxduO4M2KAgqLdJ3wUhkjRsdeKObu2hkSzWNb3d7LNykJ05lKbgFfZULa2ckwKxFY$) right now for an exclusive $50 off when you spend $500 or more with code MEGYN"
+found: 2026-12-05

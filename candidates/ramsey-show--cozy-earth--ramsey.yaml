@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: ramsey-show
+podcast_name: The Ramsey Show
+language: en
+rss: https://feeds.megaphone.fm/RM4031649020
+code: RAMSEY
+brand_guess: cozy-earth
+discount_guess: 35 %
+url_guess: https://www.cozyearth.com/ramsey
+source: https://www.ramseysolutions.com/shows/the-ramsey-show
+episode: Today's Comfort Is Costing Your Future Success
+published: 2026-12-04
+context: Get up to 35% off Cozy Earth (https://www.cozyearth.com/ramsey) with code RAMSEY.
+found: 2026-12-05

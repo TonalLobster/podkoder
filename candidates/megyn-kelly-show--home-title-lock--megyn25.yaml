@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MEGYN25
+brand_guess: home-title-lock
+discount_guess: 25 %
+url_guess: https://hometitlelock.com
+source: https://www.siriusxm.com
+episode: Prince Harry and Meghan Markle's Media COLLUSION, with Dan Wootton, Plus Taylor Swift's Victim Mentality, and Netflix's Woke "Pride and Prejudice"  |  Ep. 1453
+published: 2026-12-04
+context: "Home Title Lock: Go to https://hometitlelock.com (https://urldefense.com/v3/__https://hometitlelock.com__;!!PxibshUo2Yr_Ta5B!y3T2rGB0WoNPKVVRQAgu5BsnvsRxduO4M2KAgqLdJ3wUhkjRsdeKObu2hkSzWNb3d7LNykJ05lKbgFfZULa2BdY0r0k$) and use promo code MEGYN25 for 25% off up to two years of title fraud protection"
+found: 2026-12-05
