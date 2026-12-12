@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MEGYN
+brand_guess: cozy-earth
+discount_guess: 20 %
+url_guess: https://www.CozyEarth.com
+source: https://www.siriusxm.com
+episode: J.Lo and Michelle Obama's Narcissist Podcast, Timberlake's Revealing New Doc, and Nicky Hilton's Apology, with Maureen Callahan  |  Ep. 1458
+published: 2026-12-11
+context: "Cozy Earth: Visit https://www.CozyEarth.com (https://www.cozyearth.com/) & Use code MEGYN for up to 20% off"
+found: 2026-12-12

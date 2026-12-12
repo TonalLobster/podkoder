@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: shawn-ryan-show
+podcast_name: The Shawn Ryan Show
+language: en
+rss: https://rss.pdrl.fm/ac69ac/feeds.megaphone.fm/WWO7410387571
+brand_guess: hallow
+discount_guess: 3 months free
+url_guess: https://hallow.com/shawnryan
+source: https://shawnryanshow.com
+episode: "#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row"
+published: 2026-12-07
+context: Download Hallow and get 3 months free at https://hallow.com/shawnryan , and join the Pray25 ‘It’s a Wonderful Life’ Challenge.
+found: 2026-12-12

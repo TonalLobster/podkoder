@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+brand_guess: hallow
+discount_guess: 3 months free
+url_guess: https://hallow.com/theo
+source: https://art19.com/shows/this-past-weekend
+episode: "#699 - Independent Journalist Kayla Schrader"
+published: 2026-12-06
+context: "Hallow: Download Hallow and get 3 months free athttp://hallow.com/theo!"
+found: 2026-12-12
