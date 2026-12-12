@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+code: TPW
+brand_guess: ekster
+discount_guess: 10 %
+url_guess: https://ekster.com/tpw
+source: https://art19.com/shows/this-past-weekend
+episode: "#699 - Independent Journalist Kayla Schrader"
+published: 2026-12-06
+context: "Ekster: Pack more in your carry-on with the Ekster TravelPack™ Vacuum Kit Pro. Go to https://ekster.com/tpw and use code TPW for an extra 10% off."
+found: 2026-12-12

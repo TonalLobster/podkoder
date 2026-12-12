@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: good-hang
+podcast_name: Good Hang with Amy Poehler
+language: en
+rss: https://feeds.megaphone.fm/good-hang-with-amy-poehler
+brand_guess: altrarunning
+discount_guess: 10 % + free shipping
+url_guess: https://altrarunning.com/goodhang
+source: https://www.theringer.com
+episode: Hugh Laurie
+published: 2026-11-24
+context: GOODHANG10 for 10% at altrarunning.com/goodhang (https://www.altrarunning.com/en-us/pages/why-altra?utm_source=goodhang&utm_medium=podcast&utm_campaign=FY27). Free Shipping and Free 30-Day Trial.
+found: 2026-12-12

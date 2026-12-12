@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MEGYN
+brand_guess: blinds
+discount_guess: $50 off
+url_guess: https://Blinds.com
+source: https://www.siriusxm.com
+episode: The Shocking Targeting of Tucker and Megyn By Forces in the Trump Admin, and Dr. Fauci's GROSS Flirty Feet Texts, with Matt Taibbi  |  Ep. 1457
+published: 2026-12-10
+context: "Blinds.com: Visit https://Blinds.com (https://blinds.com/) right now for an exclusive $50 off when you spend $500 or more with code MEGYN"
+found: 2026-12-12

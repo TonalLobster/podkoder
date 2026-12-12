@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+code: WEEKEND
+brand_guess: omahasteaks
+discount_guess: 50 %
+url_guess: https://OmahaSteaks.com
+source: https://art19.com/shows/this-past-weekend
+episode: "#698 - It's Not Over"
+published: 2026-12-03
+context: "Omaha Steaks: Shophttp://OmahaSteaks.com (http://omahasteaks.com/) for Cyber Deals and get up to 50% off select items with code WEEKEND at checkout."
+found: 2026-12-12

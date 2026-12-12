@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: joe-rogan-experience
+podcast_name: The Joe Rogan Experience
+language: en
+rss: https://feeds.megaphone.fm/GLT1412515089
+brand_guess: bioptimizers
+discount_guess: 25 %
+url_guess: https://bioptimizers.com/rogan
+source: https://feeds.megaphone.fm/GLT1412515089
+episode: "#2593 - Dave Stewart"
+published: 2026-12-08
+context: "Electrolyte Breakthrough: No artificial sweeteners. Get 25% off at https://bioptimizers.com/rogan"
+found: 2026-12-12

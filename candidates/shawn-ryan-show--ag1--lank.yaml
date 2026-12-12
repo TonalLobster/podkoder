@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: shawn-ryan-show
+podcast_name: The Shawn Ryan Show
+language: en
+rss: https://rss.pdrl.fm/ac69ac/feeds.megaphone.fm/WWO7410387571
+brand_guess: ag1
+discount_guess: $101 off
+url_guess: https://drinkag1.com/SRS
+source: https://shawnryanshow.com
+episode: "#364 Alex White - NSA Engineer's Account of Snowden and the Biggest Leak in US History"
+published: 2026-12-10
+context: For a limited time, go to https://drinkag1.com/SRS (https://drinkag1.com/SRS%20)to get a free Mini Canvas Tote, Vitamin D3 plus K2, and a Next Gen flavor sampler ($101 value) with your first subscription of AG1 Pro
+found: 2026-12-12

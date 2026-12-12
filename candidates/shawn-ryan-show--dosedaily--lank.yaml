@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: shawn-ryan-show
+podcast_name: The Shawn Ryan Show
+language: en
+rss: https://rss.pdrl.fm/ac69ac/feeds.megaphone.fm/WWO7410387571
+brand_guess: dosedaily
+discount_guess: 35 %
+url_guess: https://dosedaily.co/SRS
+source: https://shawnryanshow.com
+episode: "#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row"
+published: 2026-12-07
+context: New customers can save 35% on your first month of Dose for Cholesterol by going to https://dosedaily.co/SRS or entering SRS at checkout.
+found: 2026-12-12

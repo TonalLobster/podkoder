@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+brand_guess: homeserve
+discount_guess: 50 %
+url_guess: https://HomeServe.com/MKS
+source: https://www.siriusxm.com
+episode: J.Lo and Michelle Obama's Narcissist Podcast, Timberlake's Revealing New Doc, and Nicky Hilton's Apology, with Maureen Callahan  |  Ep. 1458
+published: 2026-12-11
+context: "HomeServe: Protect your home systems from expensive repairs with https://HomeServe.com/MKS (https://homeserve.com/MKS) & get 50% off your first year of coverage."
+found: 2026-12-12

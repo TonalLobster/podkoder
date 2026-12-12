@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: weekly-show-jon-stewart
+podcast_name: The Weekly Show with Jon Stewart
+language: en
+rss: https://feeds.megaphone.fm/BVLLC2163264914
+code: TWS
+brand_guess: auraframes
+discount_guess: $5 off
+url_guess: https://auraframes.com/pdp/TWS
+source: https://art19.com/shows/jon-stewart
+episode: Straight from the Source with Kaitlan Collins
+published: 2026-12-09
+context: AURA FRAMES - Additional $5 off at https://auraframes.com/pdp/TWS promo code TWS .
+found: 2026-12-12
