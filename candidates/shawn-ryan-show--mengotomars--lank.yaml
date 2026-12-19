@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: shawn-ryan-show
+podcast_name: The Shawn Ryan Show
+language: en
+rss: https://rss.pdrl.fm/ac69ac/feeds.megaphone.fm/WWO7410387571
+brand_guess: mengotomars
+discount_guess: 50 % + free shipping
+url_guess: https://mengotomars.com/SRS
+source: https://shawnryanshow.com
+episode: "#365 Kyle Vowinkel - Inside America’s Most Elite Law Enforcement Unit: FBI HRT"
+published: 2026-12-14
+context: For a limited time, our listeners get 50% off FOR LIFE, Free Shipping, AND 3 Free Gifts at Mars Men at https://mengotomars.com/SRS.
+found: 2026-12-19

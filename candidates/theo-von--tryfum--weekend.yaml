@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+code: WEEKEND
+brand_guess: tryfum
+url_guess: https://www.tryfum.com/WEEKEND
+source: https://art19.com/shows/this-past-weekend
+episode: "#701 - Gary Owen"
+published: 2026-12-15
+context: "Fum: Head to https://www.tryfum.com/WEEKEND and use promo code WEEKEND to get your free FÜM Topper with purchase, and start The Good Habit today!"
+found: 2026-12-19
