@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MEGYN
+brand_guess: blinds
+discount_guess: $50 off
+url_guess: https://Blinds.com
+source: https://www.siriusxm.com
+episode: Horrifying New Video Shows the FULL Subway Killing, and Timberlake's Doomed PR Tour, Plus The Secret to Happiness, with Dr. Robert Waldinger  |  Ep. 1460
+published: 2026-12-15
+context: "Blinds.com: Visit https://Blinds.com (https://blinds.com/) right now for an exclusive $50 off when you spend $500 or more with code MEGYN"
+found: 2026-12-19

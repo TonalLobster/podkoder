@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MKELLY
+brand_guess: jackery
+discount_guess: 5 % + $1500 off
+url_guess: https://jackery.com
+source: https://www.siriusxm.com
+episode: Justin Timberlake's SHOCKING Abuse Reveal, Meryl Streep's Terrible "Narnia" Voice, and an "Elf on the Shelf" Murder Mystery, with Doug Brunt  |  Ep. 1463
+published: 2026-12-18
+context: "Jackery: Head over to https://jackery.com (https://urldefense.com/v3/__https://jackery.com__;!!PxibshUo2Yr_Ta5B!z5T2O3cXkoAqcR37x1_HCFAS4aCS6mJWiNIIa_u294APlT0epxbo6aJOalOYHI5Dv3l0YEOj8b6zBRKXAU2q56ZV224$) and use promo code MKELLY for an extra 5% off on orders over $1500"
+found: 2026-12-19

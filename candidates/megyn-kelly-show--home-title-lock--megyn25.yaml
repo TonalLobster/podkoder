@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: megyn-kelly-show
+podcast_name: The Megyn Kelly Show
+language: en
+rss: https://feeds.simplecast.com/RV1USAfC
+code: MEGYN25
+brand_guess: home-title-lock
+discount_guess: 25 %
+url_guess: https://hometitlelock.com
+source: https://www.siriusxm.com
+episode: Video of Road Rage Incident CHANGES the Narrative, with Matt Murphy and Viva Frei, Plus the TRUTH About Jennifer Lawrence's Face, with Dr. Anthony Youn  |  Ep. 1461
+published: 2026-12-16
+context: "Home Title Lock: Go to https://hometitlelock.com (https://urldefense.com/v3/__https://hometitlelock.com__;!!PxibshUo2Yr_Ta5B!z5T2O3cXkoAqcR37x1_HCFAS4aCS6mJWiNIIa_u294APlT0epxbo6aJOalOYHI5Dv3l0YEOj8b6zBRKXAU2qdmBsRTQ$) and use promo code MEGYN25 for 25% off up to two years of title fraud protection"
+found: 2026-12-19
