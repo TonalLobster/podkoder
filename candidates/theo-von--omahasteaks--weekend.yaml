@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+code: WEEKEND
+brand_guess: omahasteaks
+discount_guess: $100 off
+url_guess: http://OmahaSteaks.com
+source: https://art19.com/shows/this-past-weekend
+episode: "#702 - Thomas Massie"
+published: 2026-12-18
+context: "Omaha Steaks: Give the gift of unforgettable meals with Omaha Steaks. Order over $100 now and get 16 free smashburgers. Shop today http://OmahaSteaks.com and use code WEEKEND at checkout."
+found: 2026-12-26
