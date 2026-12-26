@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+code: TPW
+brand_guess: incogni
+discount_guess: 60 %
+url_guess: http://incogni.com/TPW
+source: https://art19.com/shows/this-past-weekend
+episode: "#703 - Cold Cigarette Christmas"
+published: 2026-12-23
+context: "Incogni: Go to http://incogni.com/TPW and use code TPW for 60% off an annual plan."
+found: 2026-12-26
