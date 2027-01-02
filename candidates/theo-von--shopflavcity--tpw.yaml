@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+code: TPW
+brand_guess: shopflavcity
+discount_guess: 20 %
+url_guess: http://shopflavcity.com/tpw
+source: https://art19.com/shows/this-past-weekend
+episode: "BEST OF: This Past Weekend w/ Theo Von 2026"
+published: 2026-12-31
+context: "Flav City: Go to http://shopflavcity.com/tpw and use code TPW for 20% off your first order."
+found: 2027-01-02

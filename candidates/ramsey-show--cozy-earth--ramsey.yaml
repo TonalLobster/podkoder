@@ -1,0 +1,14 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: ramsey-show
+podcast_name: The Ramsey Show
+language: en
+rss: https://feeds.megaphone.fm/RM4031649020
+code: RAMSEY
+brand_guess: cozy-earth
+discount_guess: 20 %
+url_guess: https://www.cozyearth.com/ramsey
+source: https://www.ramseysolutions.com/shows/the-ramsey-show
+episode: The Best Ramsey Show Calls from September 2026
+published: 2027-01-01
+context: Get up to 20% off Cozy Earth (https://www.cozyearth.com/ramsey) with code RAMSEY.
+found: 2027-01-02

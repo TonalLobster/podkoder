@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: shawn-ryan-show
+podcast_name: The Shawn Ryan Show
+language: en
+rss: https://rss.pdrl.fm/ac69ac/feeds.megaphone.fm/WWO7410387571
+brand_guess: trykepos
+discount_guess: 47 % + $62 off
+url_guess: https://trykepos.com/SRS
+source: https://shawnryanshow.com
+episode: "#369 Bryon Hargis - Former SpaceX Exec: “We’ve Lost the World War II Mentality”"
+published: 2026-12-28
+context: Receive 47% off your first order of kēpos, the next generation of colostrum for gut health, plus free gifts valued at $62—visit https://trykepos.com/SRS
+found: 2027-01-02
