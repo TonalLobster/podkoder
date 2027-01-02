@@ -1,0 +1,12 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: joe-rogan-experience
+podcast_name: The Joe Rogan Experience
+language: en
+rss: https://feeds.megaphone.fm/GLT1412515089
+brand_guess: superpower
+url_guess: https://superpower.com/rogan
+source: https://feeds.megaphone.fm/GLT1412515089
+episode: "#2602 - Brian Cory Dobbs"
+published: 2026-12-29
+context: Visit superpower.com/rogan to get FREE labs with any peptide plan.
+found: 2027-01-02

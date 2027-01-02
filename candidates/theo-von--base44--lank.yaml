@@ -1,0 +1,13 @@
+# Förslag från rss-scan. Granska med `npm run review`.
+podcast: theo-von
+podcast_name: This Past Weekend w/ Theo Von
+language: en
+rss: https://feeds.megaphone.fm/thispastweekend
+brand_guess: base44
+discount_guess: 30 %
+url_guess: http://base44.com/WEEKEND
+source: https://art19.com/shows/this-past-weekend
+episode: "BEST OF: This Past Weekend w/ Theo Von 2026"
+published: 2026-12-31
+context: "Base44: Build the real thing with Base44. Describe the software you need in your own words and get a working build. Get 30% off the Builder plan for your first year: Go to http://base44.com/WEEKEND."
+found: 2027-01-02
